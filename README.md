@@ -6,4 +6,4 @@
 
 A make.fun bounty entry: a small Node program that writes one line about the pettiest thing a piece of software ever did to a person — a meeting app that muted the answer, unmuted the sneeze, and captioned the sneeze as agreement — to `/output/entry.txt`, after checking it against the gate (1–140 characters, one line, not blank) and verifying the written bytes.
 
-> It muted my answer, unmuted my sneeze, and captioned the sneeze as 'yes'.
+> It muted my whole answer, unmuted my sneeze, and captioned the sneeze as 'yes'.
